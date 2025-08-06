@@ -5,7 +5,7 @@ import base64
 import matplotlib
 matplotlib.use('Agg') # Use non-interactive backend
 import matplotlib.pyplot as plt
-from ehr_logic4 import EHRQuerier # Make sure to use the updated ehr_logic file
+from EhrLogic import EHRQuerier # Make sure to use the updated ehr_logic file
 
 app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = 'uploads'
@@ -76,3 +76,4 @@ def index():
 if __name__ == '__main__':
     from waitress import serve
     serve(app, host='0.0.0.0', port=8080)
+
